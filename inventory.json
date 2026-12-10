@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Volvo Cars Surrey",
-  "generated_at": "2026-11-18T05:38:46",
-  "vehicle_count": 91,
+  "generated_at": "2026-12-09T18:13:27",
+  "vehicle_count": 93,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -13,7 +13,7 @@
       "make": "Acura",
       "model": "MDX",
       "condition": "used",
-      "price": 18603.0,
+      "price": 19603.0,
       "price_currency": "CAD"
     },
     {
@@ -24,7 +24,18 @@
       "make": "Ford",
       "model": "Fiesta Sedan (4) SE",
       "condition": "used",
-      "price": 8868.0,
+      "price": 7982.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Volvo V60 T5 AWD Premier Plus",
+      "vin": "YV1612SC1F1187482",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/eb44c448d262.html",
+      "year": 2015,
+      "make": "Volvo",
+      "model": "V60",
+      "condition": "used",
+      "price": 13773.0,
       "price_currency": "CAD"
     },
     {
@@ -35,51 +46,51 @@
       "make": "Acura",
       "model": "RDX",
       "condition": "used",
-      "price": 21603.0,
+      "price": 19788.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Toyota Camry 4-Door Sedan LE 6A",
-      "vin": "4T1BF1FK0HU314530",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/ecd1fe09980d.html",
-      "year": 2017,
-      "make": "Toyota",
-      "model": "Camry",
-      "condition": "used",
-      "price": 16603.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Audi SQ5 3.0T Technik quattro 8sp Tiptronic",
-      "vin": "WA1C4AFY0J2033942",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/29302ea2276a.html",
+      "name": "2018 Toyota Corolla 4-door Sedan CE CVTi-S",
+      "vin": "2T1BURHE3JC042820",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/4d33956a45b5.html",
       "year": 2018,
-      "make": "Audi",
-      "model": "SQ5 3.0T Technik quattro 8sp Tiptronic",
+      "make": "Toyota",
+      "model": "Corolla",
       "condition": "used",
-      "price": 24683.0,
+      "price": 15988.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Hyundai Tucson AWD 2.0L Preferred Sun and Leather",
-      "vin": "KM8J3CA49LU273056",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/ef647fd15aa7.html",
-      "year": 2020,
+      "name": "2018 Toyota Prius Prime Upgrade",
+      "vin": "JTDKARFP0J3095156",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/afc85317fb49.html",
+      "year": 2018,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "used",
+      "price": 19251.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Hyundai Kona 1.6T AWD Trend",
+      "vin": "KM8K5CA51KU368894",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/317330bef0df.html",
+      "year": 2019,
       "make": "Hyundai",
-      "model": "Tucson",
+      "model": "Kona",
       "condition": "used",
-      "price": 17411.0,
+      "price": 21551.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Kia Seltos EX AWD",
-      "vin": "KNDEUCAA3M7221267",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/3160fe4ef860.html",
-      "year": 2021,
-      "make": "Kia",
-      "model": "Seltos",
+      "name": "2020 Ford Explorer Limited",
+      "vin": "1FMSK8FHXLGB87897",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/fdb9d42982b2.html",
+      "year": 2020,
+      "make": "Ford",
+      "model": "Explorer",
       "condition": "used",
-      "price": 20934.0,
+      "price": 27603.0,
       "price_currency": "CAD"
     },
     {
@@ -90,7 +101,18 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 23872.0,
+      "price": 23496.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Volvo XC60 B6 AWD Momentum",
+      "vin": "LYV062RK9NB943254",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/21954e5c78dc.html",
+      "year": 2022,
+      "make": "Volvo",
+      "model": "XC60",
+      "condition": "used",
+      "price": 39887.0,
       "price_currency": "CAD"
     },
     {
@@ -101,51 +123,29 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "used",
-      "price": 43095.0,
+      "price": 41422.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Audi Q3 45 2.0T Technik quattro 8sp Tiptronic",
-      "vin": "WA1FECF34P1078911",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/5d57328a9063.html",
-      "year": 2023,
-      "make": "Audi",
-      "model": "Q3",
-      "condition": "used",
-      "price": 36595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Grand Cherokee Summit",
-      "vin": "1C4RJHEG4PC569693",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/d1b5783beac4.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 41136.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Volvo V60 Cross Country B5 AWD Ultimate",
-      "vin": "YV4L12WC4P2105787",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/550459174cd2.html",
-      "year": 2023,
+      "name": "2022 Volvo XC90 Recharge Recharge R-Design",
+      "vin": "YV4BR0CM5N1775468",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/e01944bec1cc.html",
+      "year": 2022,
       "make": "Volvo",
-      "model": "V60",
+      "model": "XC90",
       "condition": "used",
-      "price": 44663.0,
+      "price": 39826.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Volvo XC40 B5 AWD Plus - Dark",
-      "vin": "YV4L12UW2P2963028",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/7f27db253107.html",
+      "name": "2023 Volvo XC40 B4 AWD Core Base",
+      "vin": "YV4K92UK3P2958373",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/42296a0ad126.html",
       "year": 2023,
       "make": "Volvo",
       "model": "XC40",
       "condition": "used",
-      "price": 36995.0,
+      "price": 29826.0,
       "price_currency": "CAD"
     },
     {
@@ -189,7 +189,29 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "condition": "used",
-      "price": 47622.0,
+      "price": 45736.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volvo S60 Recharge T8 eAWD PHEV Ultimate Black Edition",
+      "vin": "7JRH60FJXRG296409",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/9b5d901c9220.html",
+      "year": 2024,
+      "make": "Volvo",
+      "model": "S60 Recharge T8 eAWD PHEV Ultimate Black Edition",
+      "condition": "used",
+      "price": 53843.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Volvo XC40 B5 AWD Ultimate Bright Theme",
+      "vin": "YV4L12UF0R2272244",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/71fe27f1be6c.html",
+      "year": 2024,
+      "make": "Volvo",
+      "model": "XC40",
+      "condition": "used",
+      "price": 42898.0,
       "price_currency": "CAD"
     },
     {
@@ -200,7 +222,7 @@
       "make": "Volvo",
       "model": "XC60",
       "condition": "used",
-      "price": 48595.0,
+      "price": 43738.0,
       "price_currency": "CAD"
     },
     {
@@ -215,28 +237,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Volvo XC90 Recharge T8 eAWD PHEV Plus Bright Theme 7-Seater",
-      "vin": "YV4H60CE6R1160252",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/5743abf83a96.html",
-      "year": 2024,
-      "make": "Volvo",
-      "model": "XC90 Recharge T8 eAWD PHEV Plus Bright Theme 7-Seater",
-      "condition": "used",
-      "price": 68103.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Volvo XC90 B6 AWD Core Bright Theme 7-Seater",
-      "vin": "YV4062PK6R1162995",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/935e2b816529.html",
-      "year": 2024,
-      "make": "Volvo",
-      "model": "XC90",
-      "condition": "used",
-      "price": 51595.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Volvo XC90 B6 AWD Ultimate Bright Theme 7-Seater",
       "vin": "YV4062PF9R1146809",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/2f02d1f91971.html",
@@ -248,6 +248,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Chevrolet Equinox EV 4dr LT",
+      "vin": "3GN7DLRR8SS241135",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/cefc0b6a5e04.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "used",
+      "price": 37883.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Volvo EX40 Twin Motor AWD Ultra",
       "vin": "YV4ER3HL5S2552657",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/c540bb1d020c.html",
@@ -255,18 +266,18 @@
       "make": "Volvo",
       "model": "EX40 Twin Motor AWD Ultra",
       "condition": "used",
-      "price": 65103.0,
+      "price": 64961.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volvo XC40 B5 AWD Core Bright Theme",
-      "vin": "YV4L12UJ7S2558974",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/3bb0a9821a67.html",
+      "name": "2025 Volvo XC60 Plug-in Hybrid T8 AWD Plus Dark Theme",
+      "vin": "YV4H60RC1S1158565",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/83c3a9349a53.html",
       "year": 2025,
       "make": "Volvo",
-      "model": "XC40",
+      "model": "XC60 Plug-In Hybrid",
       "condition": "used",
-      "price": 37988.0,
+      "price": 65778.0,
       "price_currency": "CAD"
     },
     {
@@ -278,17 +289,6 @@
       "model": "XC60",
       "condition": "used",
       "price": 62338.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volvo XC90 Plug-in Hybrid T8 AWD Ultra Bright Theme 7-Seater",
-      "vin": "YV4H60PF1S1307571",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/9c007c7eac92.html",
-      "year": 2025,
-      "make": "Volvo",
-      "model": "XC90 Plug-In Hybrid",
-      "condition": "used",
-      "price": 72603.0,
       "price_currency": "CAD"
     },
     {
@@ -310,29 +310,29 @@
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "used",
-      "price": 73603.0,
+      "price": 71103.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volvo XC90 B6 AWD Ultra Bright Theme 7-Seater",
-      "vin": "YV4062PG6S1394224",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/35772aa9e1f3.html",
+      "name": "2025 Volvo XC90 Plug-in Hybrid T8 AWD Ultra Bright Theme 7-Seater",
+      "vin": "YV4H60PF1S1307571",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/e8f082089a2c.html",
       "year": 2025,
       "make": "Volvo",
-      "model": "XC90",
+      "model": "XC90 Plug-In Hybrid",
       "condition": "used",
-      "price": 57603.0,
+      "price": 70998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volvo EX40 Twin Motor AWD Plus",
-      "vin": "YV4ER3HK7T2704964",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/5f957c3126b5.html",
+      "name": "2026 Honda Passport TrailSport Touring Blackout AWD",
+      "vin": "5FNYF9H8XTB504335",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/f52b67a7c4a8.html",
       "year": 2026,
-      "make": "Volvo",
-      "model": "EX40 Twin Motor AWD Plus",
+      "make": "Honda",
+      "model": "Passport",
       "condition": "used",
-      "price": 63998.0,
+      "price": 59822.0,
       "price_currency": "CAD"
     },
     {
@@ -358,6 +358,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Volvo XC60 Plug-in Hybrid T8 AWD Ultra Dark Theme",
+      "vin": "YV4H60RM1T1447844",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/4718ac5c170a.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "XC60 Plug-In Hybrid",
+      "condition": "used",
+      "price": 76276.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Volvo XC90 Plug-in Hybrid T8 AWD Plus Dark Theme 7-Seater",
       "vin": "YV4H60PC1T1509379",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/adb978ac6f02.html",
@@ -369,6 +380,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Volvo XC90 Plug-in Hybrid T8 AWD Ultra Dark Theme 7-Seater",
+      "vin": "YV4H60PM2T1429047",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/4069bc7e98ab.html",
+      "year": 2026,
+      "make": "Volvo",
+      "model": "XC90 Plug-In Hybrid",
+      "condition": "used",
+      "price": 82503.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Volvo XC90 B6 AWD Ultra Dark Theme 7-Seater",
       "vin": "YV4062PM1T1483710",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/3d66fa2f92ed.html",
@@ -376,7 +398,7 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "used",
-      "price": 68497.0,
+      "price": 66838.0,
       "price_currency": "CAD"
     },
     {
@@ -387,7 +409,7 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "used",
-      "price": 68583.0,
+      "price": 67662.0,
       "price_currency": "CAD"
     },
     {
