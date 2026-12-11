@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Volvo Cars Surrey",
-  "generated_at": "2026-12-10T21:25:45",
-  "vehicle_count": 99,
+  "generated_at": "2026-12-10T21:34:36",
+  "vehicle_count": 97,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -422,17 +422,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Volvo EX30 Plus",
-      "vin": "YV4EK3ZK1T2726378",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/new/2f54ad349f2d.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "EX30",
-      "condition": "new",
-      "price": 53151.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Volvo XC40 B5 AWD Ultra Dark Theme",
       "vin": "YV4L12UM3T2721616",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/new/dde2d242b64f.html",
@@ -638,7 +627,7 @@
       "make": "Volvo",
       "model": "XC60",
       "condition": "new",
-      "price": 68297.0,
+      "price": 69297.0,
       "price_currency": "CAD"
     },
     {
@@ -682,7 +671,7 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "new",
-      "price": 80928.0,
+      "price": 82428.0,
       "price_currency": "CAD"
     },
     {
@@ -704,7 +693,7 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "new",
-      "price": 85358.0,
+      "price": 86858.0,
       "price_currency": "CAD"
     },
     {
@@ -715,7 +704,7 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "new",
-      "price": 83758.0,
+      "price": 85258.0,
       "price_currency": "CAD"
     },
     {
@@ -759,7 +748,7 @@
       "make": "Volvo",
       "model": "XC60 Plug-In Hybrid",
       "condition": "new",
-      "price": 88303.0,
+      "price": 85303.0,
       "price_currency": "CAD"
     },
     {
@@ -895,17 +884,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Volvo XC60 B5 AWD Ultra Dark Theme",
-      "vin": "YV4M22RM2V1548996",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/new/d8fb284165ec.html",
-      "year": 2027,
-      "make": "Volvo",
-      "model": "XC60",
-      "condition": "new",
-      "price": 70628.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Volvo XC60 B5 AWD Ultra Black Edition",
       "vin": "YV4M22RD1V1572870",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/new/8500b255c669.html",
@@ -1001,7 +979,7 @@
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "new",
-      "price": 93181.0,
+      "price": 94181.0,
       "price_currency": "CAD"
     },
     {
