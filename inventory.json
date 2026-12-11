@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Volvo Cars Surrey",
-  "generated_at": "2026-12-09T18:53:49",
-  "vehicle_count": 100,
+  "generated_at": "2026-12-10T21:25:45",
+  "vehicle_count": 99,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -28,17 +28,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Volvo V60 T5 AWD Premier Plus",
-      "vin": "YV1612SC1F1187482",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/eb44c448d262.html",
-      "year": 2015,
-      "make": "Volvo",
-      "model": "V60",
-      "condition": "used",
-      "price": 13773.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Acura RDX at",
       "vin": "5J8TB4H35GL802356",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/c1422ffa9a68.html",
@@ -48,6 +37,15 @@
       "condition": "used",
       "price": 19788.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2016 Volvo XC60 Premier",
+      "vin": "YV449MDK1G2863461",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/e570c34ed924.html",
+      "year": 2016,
+      "make": "Volvo",
+      "model": "XC60",
+      "condition": "used"
     },
     {
       "name": "2018 Toyota Corolla 4-door Sedan CE CVTi-S",
@@ -80,17 +78,6 @@
       "model": "Kona",
       "condition": "used",
       "price": 21551.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Ford Explorer Limited",
-      "vin": "1FMSK8FHXLGB87897",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/fdb9d42982b2.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "used",
-      "price": 27603.0,
       "price_currency": "CAD"
     },
     {
@@ -281,6 +268,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Volvo XC60 Plug-in Hybrid T8 AWD Ultra Black Edition",
+      "vin": "LYVH60RD7SB023515",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/ee4941d07edc.html",
+      "year": 2025,
+      "make": "Volvo",
+      "model": "XC60 Plug-In Hybrid",
+      "condition": "used",
+      "price": 69887.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Volvo XC60 B5 AWD Ultra Black Edition",
       "vin": "YV4M12RD5S1211365",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/75205fc9283b.html",
@@ -299,7 +297,7 @@
       "make": "Volvo",
       "model": "XC90 Plug-In Hybrid",
       "condition": "used",
-      "price": 74603.0,
+      "price": 72603.0,
       "price_currency": "CAD"
     },
     {
@@ -365,18 +363,7 @@
       "make": "Volvo",
       "model": "V90",
       "condition": "used",
-      "price": 69603.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volvo XC40 B5 AWD Ultra Black Edition",
-      "vin": "YV4L12UD0T2778419",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-volvo-cars-surrey-mirror/used/2cf4a52085cd.html",
-      "year": 2026,
-      "make": "Volvo",
-      "model": "XC40",
-      "condition": "used",
-      "price": 49998.0,
+      "price": 69103.0,
       "price_currency": "CAD"
     },
     {
